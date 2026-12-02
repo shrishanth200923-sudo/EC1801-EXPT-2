@@ -124,15 +124,8 @@ Y_AND = A.B
 Y_OR = A+B
 Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
-```
-Time=0 a=0 b=0 | AND=0 OR=0 NOT(a)=1
-Time=10 a=0 b=1 | AND=0 OR=1 NOT(a)=1
-Time=20 a=1 b=0 | AND=0 OR=1 NOT(a)=0
-Time=30 a=1 b=1 | AND=1 OR=1 NOT(a)=0
-$finish called from file "logic_gates_tb.v", line 25.
-$finish at simulation time 40
-           V C S   S i m u l a t i o n   R e p o r t
-```
+<img width="967" height="213" alt="image" src="https://github.com/user-attachments/assets/d119cdce-23e1-4e91-86ed-d70f090974b7" />
+
 Output
 # OUTPUT
 
